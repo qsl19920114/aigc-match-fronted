@@ -1,0 +1,24 @@
+/* 皮影戏游戏字体样式 */
+@import url('https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=ZCOOL+XiaoWei&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Zhi+Mang+Xing&display=swap');
+
+/* 字体备用方案 */
+.nzgrKangxi {
+  font-family: 'Ma Shan Zheng', 'Zhi Mang Xing', '华文楷体', 'STKaiti', 'KaiTi', serif;
+}
+
+.kingHwa-old-song {
+  font-family: 'ZCOOL XiaoWei', '宋体', 'SimSun', serif;
+}
+
+/* 垂直文本优化 */
+.vertical-text {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+}
+
+.vertical-text-mixed {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
